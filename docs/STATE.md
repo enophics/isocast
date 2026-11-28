@@ -585,7 +585,7 @@ through `pr.sh` (implementers: ci/<lane> snapshots and their PRs) and `merge-pr.
 ## 7. Open decisions and waiting on Ryan
 
 - **Visual judge key (2026-10-23):** `CLAW_API_KEY` is an Claw Console API key for Console inference
-  (https://claw.ai/v2/docs/console/), added by Ryan 2026-10-23 14:07 UTC. **It expires after 30 days, about
+  (https://claw.sc/v2/docs/console/), added by Ryan 2026-10-23 14:07 UTC. **It expires after 30 days, about
   2026-11-22**; a cronctl job (`isocast-visual-judge-key-expiry`) notifies Ryan on 2026-11-18. Rotating means a new
   Console key, then replacing the secret in the `visual-judge` environment (main-only, Ryan's approval), where it
   lives; there's no repository-level copy.

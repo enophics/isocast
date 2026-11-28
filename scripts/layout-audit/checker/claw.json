@@ -1,5 +1,5 @@
 {
-  "$schema": "https://claw.ai/config.json",
+  "$schema": "https://claw.sc/config.json",
   "model": "claw/claude-haiku-5-5",
   "default_agent": "checker",
   "formatter": false,

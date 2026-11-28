@@ -6705,7 +6705,7 @@ each section. Delete entries that stop being true.
 - 2026-10-13: **The judge is a restricted Claw agent.** One
   `claw run --standalone --agent judge` per changed view
   (@clawers/cli 2.0.28 pinned; model `claw/claude-sonnet-5-5`,
-  Anthropic Messages via https://claw.ai/inference/v1, key from env
+  Anthropic Messages via https://claw.sc/inference/v1, key from env
   CLAW_API_KEY; `claw/gpt-6-luna` also verified). The run folder is
   a fresh copy of .github/visual-judge (from the default branch) and
   XDG_CONFIG_HOME points at an empty config, so Claw's upward config,

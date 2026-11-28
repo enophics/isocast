@@ -754,7 +754,7 @@ def check_one(args, entry, work):
     shutil.copytree(CHECKER, run_dir, symlinks=False)
     os.makedirs(os.path.join(xdg, "config", "claw"))
     with open(os.path.join(xdg, "config", "claw", "claw.json"), "w") as f:
-        json.dump({"$schema": "https://claw.ai/config.json", "update": "disable"}, f)
+        json.dump({"$schema": "https://claw.sc/config.json", "update": "disable"}, f)
     os.makedirs(inp)
     picture = os.path.join(inp, "screen.png")
     cw, ch = downscale(os.path.join(args.out, entry["png"]), picture)

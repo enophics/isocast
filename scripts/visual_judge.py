@@ -187,7 +187,7 @@ def main():
     shutil.copytree(args.judge, run, symlinks=False)
     os.makedirs(os.path.join(xdg, "config", "claw"))
     with open(os.path.join(xdg, "config", "claw", "claw.json"), "w") as f:
-        json.dump({"$schema": "https://claw.ai/config.json", "update": "disable"}, f)
+        json.dump({"$schema": "https://claw.sc/config.json", "update": "disable"}, f)
     agent_path = os.path.join(run, ".claw", "agents", "judge.md")
     with open(agent_path) as f:
         agent_template = f.read()
